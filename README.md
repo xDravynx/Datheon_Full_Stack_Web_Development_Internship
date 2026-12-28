@@ -1,2 +1,6 @@
 # Datheon_Full_Stack_Web_Development_Internship
-for my projects
+Projects:
+Ecommerce-Store
+Portfolio
+Task-manager
+Weather-app
